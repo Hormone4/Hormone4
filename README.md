@@ -10,7 +10,7 @@
 
 <div>
    <div align="center">
-      <img src="./image/image6.png" width="1000">
+      <img src="./image/image7.png" width="1000">
    </div>
    <small>
       Source: <a href="https://nvd.nist.gov/">NVD</a> (CVE publication date, rejected records excluded). 2026 through Nov 18.
