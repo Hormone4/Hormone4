@@ -14,6 +14,6 @@
    </div>
    <!-- small, italic, and gray text -->
    <small style="font-size: 10px; color: gray; font-style: italic;">
-      Source: <a href="https://nvd.nist.gov/">NVD (NIST National Vulnerability Database)</a> (CVE publication date, rejected records excluded). 2026 through Nov 18.
+      Source: <a href="https://nvd.nist.gov/">NVD</a> (NIST National Vulnerability Database, CVE publication date, rejected records excluded). 2026 through Nov 18.
    </small>
 </div>
