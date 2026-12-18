@@ -12,7 +12,8 @@
    <div align="center">
       <img src="./image/image7.png" width="1000">
    </div>
-   <small>
+   <!-- small, italic, and gray text -->
+   <small style="font-size: 10px; color: gray; font-style: italic;">
       Source: <a href="https://nvd.nist.gov/">NVD</a> (CVE publication date, rejected records excluded). 2026 through Nov 18.
    </small>
 </div>
